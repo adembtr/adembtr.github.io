@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Personal website of Adem Batur — 3D point-cloud portrait, projects, CV",
+  "description": "Personal website of Adem Batur — projects, competitions, CV",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

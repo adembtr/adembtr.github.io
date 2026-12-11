@@ -173,6 +173,12 @@ h3 { font-size: clamp(20px, 2vw, 24px); }
   text-align: center;
   display: flex; flex-direction: column; align-items: center;
 }
+.hero-copy::before {
+  /* a soft dark pool behind the text, so it stays readable over the point cloud */
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  left: -12%; right: -12%; top: -14%; bottom: 0;
+  background: radial-gradient(closest-side, rgba(9, 11, 18, 0.78), rgba(9, 11, 18, 0.45) 60%, rgba(9, 11, 18, 0));
+}
 .hero-copy .kicker { margin-bottom: 10px; opacity: 0.9; }
 .hero-name {
   font-size: clamp(54px, 8.8vw, 118px);
@@ -515,3 +521,25 @@ html.cloudshot .hero-hint, html.cloudshot .skip, html.cloudshot main > :not(.her
   .project-dialog[open] { animation: none; }
   .btn, .project-card, .contact-card { transition: none; }
 }
+
+/* ---------------------------------------------------------------- competitions, other work, links in text */
+.col-title {
+  font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--accent); margin: 0 0 22px;
+}
+.competitions .two-col { margin-top: 8px; }
+.tl-item h3 a, .tl-org a { color: inherit; text-decoration: none; border-bottom: 1px solid color-mix(in srgb, currentColor 30%, transparent); }
+.tl-item h3 a:hover, .tl-org a:hover { border-bottom-color: currentColor; }
+.other-work {
+  margin-top: 28px; padding: 22px 24px; border: 1px solid var(--line); border-radius: 16px; background: var(--bg-2);
+}
+.other-work h3 {
+  font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--muted); margin: 0 0 12px;
+}
+.other-work ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; color: var(--fg-2); font-size: 15px; }
+.other-work li { position: relative; padding-left: 18px; }
+.other-work li::before { content: ""; position: absolute; left: 0; top: 0.72em; width: 8px; height: 2px; background: var(--accent); }
+.other-work a, .about-text a { color: var(--accent-2); text-decoration: none; border-bottom: 1px solid color-mix(in srgb, var(--accent-2) 40%, transparent); }
+.other-work a:hover, .about-text a:hover { border-bottom-color: var(--accent-2); }
+html.og .highlights { display: none; }

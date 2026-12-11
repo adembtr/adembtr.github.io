@@ -77,6 +77,42 @@ export function tileSVG(kind, accent) {
         }).join('')}
         <path d="M130 330 h380" ${faint}/>
         <text x="60" y="60" font-family="JetBrains Mono, monospace" font-size="14" fill="rgba(255,255,255,0.55)">4 × servo · interpolated poses</text>`);
+    case 'board':
+      return frame(a, `
+        <rect x="60" y="56" width="400" height="236" rx="10" ${faint}/>
+        <path d="M110 236 h170" ${faint}/>
+        <rect x="140" y="172" width="74" height="64" rx="4" ${stroke}/>
+        <path d="M218 204 h86" ${stroke}/><path d="M294 196 l10 8 -10 8" ${stroke}/>
+        <text x="316" y="212" font-family="Fraunces, Georgia, serif" font-size="26" fill="rgba(255,255,255,0.9)">F = m·a</text>
+        <path d="M150 120 q40 -40 80 0 t80 0" ${stroke} opacity="0.55" stroke-dasharray="6 8"/>
+        <path d="M352 150 l48 -48" stroke="rgba(255,255,255,0.7)" stroke-width="7" stroke-linecap="round"/>
+        <circle cx="352" cy="150" r="4" fill="${a}"/>
+        ${Array.from({ length: 9 }, (_, i) => {
+          const h = 12 + 46 * Math.abs(Math.sin(i * 1.1 + 0.4));
+          return `<rect x="${492 + i * 12}" y="${174 - h / 2}" width="5" height="${h}" rx="2.5" fill="${a}" opacity="${0.45 + 0.5 * Math.abs(Math.sin(i * 0.7))}"/>`;
+        }).join('')}
+        <text x="60" y="330" font-family="JetBrains Mono, monospace" font-size="14" fill="rgba(255,255,255,0.55)">speaks · draws · in time</text>`);
+    case 'sky':
+      return frame(a, `
+        ${Array.from({ length: 46 }, (_, i) => `<circle cx="${30 + ((i * 131) % 580)}" cy="${24 + ((i * 71) % 270)}" r="${0.8 + (i % 3) * 0.6}" fill="rgba(255,255,255,${0.22 + (i % 4) * 0.13})"/>`).join('')}
+        <circle cx="236" cy="206" r="6" fill="${a}" opacity="0.3"/>
+        <circle cx="300" cy="182" r="6" fill="${a}" opacity="0.55"/>
+        <circle cx="364" cy="158" r="7" fill="${a}"/>
+        <path d="M248 202 L350 164" ${stroke} stroke-dasharray="5 7"/>
+        <circle cx="364" cy="158" r="24" ${faint}/>
+        <path d="M364 122 v14 M364 180 v14 M328 158 h14 M386 158 h14" ${faint}/>
+        <text x="60" y="330" font-family="JetBrains Mono, monospace" font-size="14" fill="rgba(255,255,255,0.55)">blink · season 1 → season 2 · 10.36″/yr</text>`);
+    case 'plate':
+      return frame(a, `
+        <rect x="80" y="96" width="270" height="170" rx="10" ${faint}/>
+        <text x="92" y="88" font-family="JetBrains Mono, monospace" font-size="12" fill="rgba(255,255,255,0.55)">vehicle</text>
+        <rect x="150" y="200" width="130" height="36" rx="4" ${stroke}/>
+        <text x="160" y="225" font-family="JetBrains Mono, monospace" font-size="17" fill="rgba(255,255,255,0.88)">34 ABC 123</text>
+        <path d="M372 218 h46" ${faint}/><path d="M410 210 l8 8 -8 8" ${faint}/>
+        <rect x="438" y="184" width="150" height="70" rx="8" ${stroke}/>
+        <text x="456" y="214" font-family="JetBrains Mono, monospace" font-size="16" fill="rgba(255,255,255,0.88)">34ABC123</text>
+        <text x="456" y="238" font-family="JetBrains Mono, monospace" font-size="12" fill="${a}">valid TR format</text>
+        <text x="60" y="330" font-family="JetBrains Mono, monospace" font-size="14" fill="rgba(255,255,255,0.55)">detect → crop → read</text>`);
     case 'db':
     default:
       return frame(a, `

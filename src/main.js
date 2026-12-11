@@ -1,5 +1,5 @@
 import './style.css';
-import { UI, LINKS, PROJECTS, EXPERIENCE, EDUCATION, HONORS, SKILLS } from './content.js';
+import { UI, PROJECTS, EXPERIENCE, EDUCATION, COMP_2026, COMP_2027, HONORS, SKILLS, OTHER_WORK } from './content.js';
 import { tileSVG } from './tiles.js';
 import { initHero } from './hero.js';
 
@@ -18,6 +18,8 @@ function applyStatic() {
   document.title = ui('meta.title');
   document.querySelector('meta[name="description"]')?.setAttribute('content', ui('meta.description'));
   document.querySelectorAll('[data-i18n]').forEach((el) => { el.textContent = ui(el.dataset.i18n); });
+  // only for our own static strings that carry a link
+  document.querySelectorAll('[data-i18n-html]').forEach((el) => { el.innerHTML = ui(el.dataset.i18nHtml); });
   document.querySelectorAll('[data-i18n-attr]').forEach((el) => {
     el.dataset.i18nAttr.split(',').forEach((pair) => {
       const [attr, key] = pair.split(':').map((s) => s.trim());
@@ -89,8 +91,8 @@ function coverNode(p, forDialog = false) {
 
 // ------------------------------------------------------------------ projects grid
 // display order and which cards take half the row (keeps the 12-column grid gap-free)
-const ORDER = ['nuron', 'dotnote', 'ghost-cursor', 'arc-agi3', 'mathai', 'rag-pdf-qa', 'whisper-phone', 'servo-hand', 'library'];
-const SPAN6 = new Set(['nuron', 'dotnote', 'ghost-cursor', 'arc-agi3', 'servo-hand', 'library']);
+const ORDER = ['nuron', 'dotnote', 'tahta', 'fazari', 'ghost-cursor', 'plate-ocr', 'arc-agi3', 'mathai', 'rag-pdf-qa', 'whisper-phone', 'servo-hand', 'library'];
+const SPAN6 = new Set(['nuron', 'dotnote', 'tahta', 'fazari', 'ghost-cursor', 'plate-ocr']);
 const ORDERED = [...PROJECTS].sort((a, b) => ORDER.indexOf(a.id) - ORDER.indexOf(b.id));
 
 function renderProjects() {
@@ -110,7 +112,7 @@ function renderProjects() {
       h('div', { class: 'body' },
         h('h3', {}, titleBtn),
         h('p', { class: 'sub' }, t(p.subtitle)),
-        h('div', { class: 'meta' }, p.stack.slice(0, p.featured ? 5 : 3).map((s) => h('span', { class: 'tag' }, s))),
+        h('div', { class: 'meta' }, (p.stack || []).slice(0, p.featured ? 5 : 3).map((s) => h('span', { class: 'tag' }, s))),
       ),
       h('span', { class: 'open', 'aria-hidden': 'true', html: ICON_ARROW }),
     );
@@ -153,7 +155,8 @@ function openProject(p, trigger) {
     active = i;
     const m = p.media[i];
     main.replaceChildren(mediaMain(p, m));
-    caption.textContent = `${m.type === 'video' ? ui('projects.video') : m.type === 'tile' ? ui('projects.illustration') : ''}${m.type === 'image' ? '' : ' · '}${t(m.alt)}`;
+    const alt = m.type === 'tile' ? t(m.alt).replace(/^(Illustration|İllüstrasyon):\s*/, '') : t(m.alt);
+    caption.textContent = `${m.type === 'video' ? ui('projects.video') : m.type === 'tile' ? ui('projects.illustration') : ''}${m.type === 'image' ? '' : ' · '}${alt}`;
     thumbs.querySelectorAll('.dlg-thumb').forEach((b, j) => b.classList.toggle('active', j === i));
   }
   if (p.media.length > 1) {
@@ -189,10 +192,10 @@ function openProject(p, trigger) {
           h('ul', { class: 'dlg-bullets' }, t(p.bullets).map((b) => h('li', {}, b))),
         ),
         h('div', { class: 'dlg-facts' },
-          h('div', { class: 'dlg-fact' }, h('span', { class: 'k' }, ui('projects.role')), t(p.role)),
+          p.role ? h('div', { class: 'dlg-fact' }, h('span', { class: 'k' }, ui('projects.role')), t(p.role)) : null,
           h('div', { class: 'dlg-fact' }, h('span', { class: 'k' }, ui('projects.period')), t(p.period)),
-          h('div', { class: 'dlg-fact' }, h('span', { class: 'k' }, ui('projects.stack')), h('div', { class: 'meta', style: 'display:flex;flex-wrap:wrap;gap:6px;margin-top:4px' }, p.stack.map((s) => h('span', { class: 'tag' }, s)))),
-          p.links.length ? h('div', { class: 'dlg-fact' }, h('span', { class: 'k' }, 'Links'), links) : null,
+          p.stack?.length ? h('div', { class: 'dlg-fact' }, h('span', { class: 'k' }, ui('projects.stack')), h('div', { class: 'meta', style: 'display:flex;flex-wrap:wrap;gap:6px;margin-top:4px' }, p.stack.map((s) => h('span', { class: 'tag' }, s)))) : null,
+          p.links.length ? h('div', { class: 'dlg-fact' }, h('span', { class: 'k' }, ui('projects.links')), links) : null,
         ),
       ),
     ),
@@ -216,15 +219,19 @@ dialog.addEventListener('click', (e) => {
 });
 
 // ------------------------------------------------------------------ lists
+const linked = (text, url) => (t(url) ? h('a', { href: t(url), target: '_blank', rel: 'noopener' }, text) : text);
 function renderTimeline(sel, items) {
   const ol = $(sel);
   ol.replaceChildren(...items.map((it) =>
     h('li', { class: 'tl-item reveal' },
       h('p', { class: 'tl-when' }, t(it.when)),
-      h('h3', {}, t(it.title)),
-      h('p', { class: 'tl-org' }, t(it.org)),
+      h('h3', {}, linked(t(it.title), it.url)),
+      t(it.org) ? h('p', { class: 'tl-org' }, linked(t(it.org), it.orgUrl)) : null,
       t(it.text) ? h('p', { class: 'tl-text' }, t(it.text)) : null,
     )));
+}
+function renderOtherWork() {
+  $('#otherWork').replaceChildren(...(OTHER_WORK[lang] || OTHER_WORK.en).map((s) => h('li', { html: s })));
 }
 function renderSkills() {
   const root = $('#skillGroups');
@@ -247,7 +254,10 @@ function observeReveals() {
 function renderAll() {
   applyStatic();
   renderProjects();
+  renderOtherWork();
   renderTimeline('#expList', EXPERIENCE);
+  renderTimeline('#comp2026List', COMP_2026);
+  renderTimeline('#comp2027List', COMP_2027);
   renderTimeline('#eduList', EDUCATION);
   renderTimeline('#honorList', HONORS);
   renderSkills();
@@ -284,18 +294,18 @@ if (location.search.includes('og=1')) document.documentElement.classList.add('og
 if (location.search.includes('cloudshot=1')) document.documentElement.classList.add('cloudshot');
 const heroCanvas = $('#heroCanvas');
 const heroWrap = $('#heroCanvasWrap');
-const heroFallback = $('#heroFallback');
 const heroCopy = $('#heroCopy');
 window.__hero = { ready: false };
 initHero({
   canvas: heroCanvas,
   wrap: heroWrap,
-  fallbackImg: heroFallback,
   onReady: () => { window.__hero.ready = true; },
-  onNoWebGL: () => { $('#heroNoWebgl').hidden = false; $('#heroHint').hidden = true; window.__hero.ready = true; window.__hero.fallback = true; },
-}).then((api) => { window.__hero.api = api; });
+  // without WebGL the hero keeps its CSS gradient and grid
+  onNoWebGL: () => { window.__hero.ready = true; window.__hero.fallback = true; },
+}).then((api) => { window.__hero.api = api; })
+  .catch((e) => { console.warn('hero background unavailable', e); window.__hero.ready = true; });
 
-// fade the hero copy as the cloud disperses
+// fade the hero copy as the page scrolls
 addEventListener('scroll', () => {
   const k = Math.min(1, scrollY / (innerHeight * 0.6));
   heroCopy.style.opacity = String(1 - k * 0.9);

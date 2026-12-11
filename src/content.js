@@ -21,11 +21,9 @@ export const UI = {
     'hero.cta1': 'See projects',
     'hero.cta2': 'Download CV',
     'hero.scroll': 'Scroll',
-    'hero.hint': 'Move your pointer to turn the portrait',
-    'hero.alt': 'Point-cloud portrait of Adem Batur built from a photo with monocular depth estimation',
     'hl.title': 'Highlights',
     'hl.1v': 'Finalist',
-    'hl.1l': 'TEKNOFEST 2026 AI in Aviation · Team NURON, captain',
+    'hl.1l': 'TEKNOFEST 2026 AI in Aviation · 7th in the finals · Team NURON, captain',
     'hl.2v': '2nd',
     'hl.2l': 'online simulation round, which drew 150+ teams',
     'hl.3v': '~1.6 m',
@@ -41,7 +39,7 @@ export const UI = {
     'about.kicker': 'About',
     'about.title': 'Building towards brain-like minds for humanoid robots.',
     'about.p1':
-      "I'm a third-year Computer Engineering student at Sakarya University (GPA 3.48/4.00) with a minor in Control & Automation. My long-term goal is to build brain-like intelligence for humanoid robots, and I learn by building the pieces such a robot needs: perception, self-localisation and agents that act.",
+      'I am a third-year Computer Engineering student at Sakarya University and chose my field because I love it. I research everything I work on in depth and do not stop until it is at its best. Just as in founding <a href="https://www.linkedin.com/company/nurelif" target="_blank" rel="noopener">my own company</a>, I begin every piece of work by analysing all the competitors in the market: I take what they do well, add what they lack to my own product and raise it to a level where it can compete with them. I learn a subject in enough depth to convince any investor I meet.',
     'about.p2':
       'I care about why a method works, not only that it runs: I trace failures to their root cause and measure every fix — corrupt frames 9% → 0%, worst-case position error 982 m → 6.4 m.',
     'about.p3':
@@ -55,18 +53,24 @@ export const UI = {
     'projects.code': 'Code',
     'projects.site': 'Website',
     'projects.close': 'Close',
+    'projects.links': 'Links',
     'projects.role': 'Role',
     'projects.period': 'Period',
     'projects.stack': 'Stack',
     'projects.media': 'Media',
     'projects.illustration': 'Illustration',
     'projects.video': 'Video',
+    'projects.other': 'Other work',
     'exp.kicker': 'Experience',
     'exp.title': 'Where the work happened.',
     'edu.kicker': 'Education',
     'edu.title': 'Education',
-    'honors.kicker': 'Honors',
-    'honors.title': 'Honors & awards',
+    'comp.kicker': 'Competitions',
+    'comp.title': 'Results, and what comes next.',
+    'comp.2026': '2026 results',
+    'comp.2027': '2027 · in preparation',
+    'honors.kicker': 'Grants & honors',
+    'honors.title': 'Grants, programmes & honors',
     'skills.kicker': 'Skills',
     'skills.title': 'Tools I work with',
     'contact.kicker': 'Contact',
@@ -75,11 +79,12 @@ export const UI = {
       'Research collaborations in AI & robotics, a 2027 internship in humanoid robotics or perception — or just to talk about a project.',
     'contact.email': 'Email',
     'contact.cv': 'Download CV (PDF)',
-    'contact.cvNote': 'English · 1 page · no phone number',
-    'footer.built': 'Built with Three.js, a point cloud of my own photo and real results only.',
+    'contact.cvNote': 'English · 2 pages',
+    'cv.href': '/assets/pdf/Adem_Batur_CV.pdf',
+    'cv.file': 'Adem_Batur_CV.pdf',
+    'footer.built': 'Built with Three.js and real results only.',
     'footer.source': 'Source on GitHub',
     'present': 'present',
-    'nowebgl': 'Your browser does not support WebGL, so here is a still image of the 3D portrait.',
   },
   tr: {
     'meta.title': 'Adem Batur — Bilgisayar Mühendisi | Yapay Zekâ Ajanları | İnsansı Robotik',
@@ -100,11 +105,9 @@ export const UI = {
     'hero.cta1': 'Projelere bak',
     'hero.cta2': 'CV indir',
     'hero.scroll': 'Kaydır',
-    'hero.hint': 'Portreyi çevirmek için imleci hareket ettirin',
-    'hero.alt': 'Adem Batur’un fotoğrafından tek kameralı derinlik kestirimiyle üretilmiş nokta bulutu portresi',
     'hl.title': 'Öne çıkanlar',
     'hl.1v': 'Finalist',
-    'hl.1l': 'TEKNOFEST 2026 Havacılıkta Yapay Zekâ · NURON takımı, kaptan',
+    'hl.1l': 'TEKNOFEST 2026 Havacılıkta Yapay Zekâ · finalde 7. · NURON takımı, kaptan',
     'hl.2v': '2.',
     'hl.2l': '150’den fazla takımın katıldığı çevrim içi simülasyon turunda',
     'hl.3v': '~1,6 m',
@@ -120,7 +123,7 @@ export const UI = {
     'about.kicker': 'Hakkımda',
     'about.title': 'İnsansı robotlar için beyin benzeri bir zekâya doğru.',
     'about.p1':
-      'Sakarya Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim (GNO 3,48/4,00) ve Elektrik-Elektronik Mühendisliği Kontrol ve Otomasyon yan dalı yapıyorum. Uzun vadeli hedefim insansı robotlar için beyin benzeri bir zekâ geliştirmek; bunu, böyle bir robotun ihtiyaç duyduğu parçaları tek tek inşa ederek öğreniyorum: algılama, kendi konumunu bulma ve harekete geçen ajanlar.',
+      'Sakarya Üniversitesi’nde Bilgisayar Mühendisliği 3. sınıf öğrencisiyim; bölümümü severek seçtim. Yaptığım her işi derinlemesine araştırırım ve en iyi hâline getirmeden bırakmam. <a href="https://www.linkedin.com/company/nurelif" target="_blank" rel="noopener">Şirketimi</a> kurarken olduğu gibi, her işe pazardaki bütün rakipleri analiz ederek başlarım: iyi yaptıklarını alır, eksik bıraktıklarını kendi ürünüme ekler, ürünümü onlarla rekabet edebilecek seviyeye taşırım. Bir konuyu, karşıma çıkan yatırımcıları ikna edebilecek derinlikte öğrenirim.',
     'about.p2':
       'Bir yöntemin yalnızca çalışmasıyla değil, neden çalıştığıyla ilgileniyorum: hataları kök nedenine kadar izliyor ve her düzeltmeyi ölçüyorum — bozuk kareler %9 → %0, en kötü konum hatası 982 m → 6,4 m.',
     'about.p3':
@@ -134,18 +137,24 @@ export const UI = {
     'projects.code': 'Kod',
     'projects.site': 'Web sitesi',
     'projects.close': 'Kapat',
+    'projects.links': 'Bağlantılar',
     'projects.role': 'Rol',
     'projects.period': 'Dönem',
     'projects.stack': 'Teknolojiler',
     'projects.media': 'Medya',
     'projects.illustration': 'İllüstrasyon',
     'projects.video': 'Video',
+    'projects.other': 'Diğer çalışmalar',
     'exp.kicker': 'Deneyim',
     'exp.title': 'İşin yapıldığı yerler.',
     'edu.kicker': 'Eğitim',
     'edu.title': 'Eğitim',
-    'honors.kicker': 'Ödüller',
-    'honors.title': 'Onurlar ve ödüller',
+    'comp.kicker': 'Yarışmalar',
+    'comp.title': 'Sonuçlar ve sıradakiler.',
+    'comp.2026': '2026 sonuçları',
+    'comp.2027': '2027 · hazırlık',
+    'honors.kicker': 'Destekler ve onurlar',
+    'honors.title': 'Destekler, programlar ve onurlar',
     'skills.kicker': 'Yetenekler',
     'skills.title': 'Çalıştığım araçlar',
     'contact.kicker': 'İletişim',
@@ -154,11 +163,12 @@ export const UI = {
       'Yapay zekâ ve robotikte araştırma iş birliği, insansı robotik ya da algılama alanında 2027 stajı — ya da sadece bir proje hakkında konuşmak için.',
     'contact.email': 'E-posta',
     'contact.cv': 'CV indir (PDF)',
-    'contact.cvNote': 'İngilizce · 1 sayfa · telefon numarası yok',
-    'footer.built': 'Three.js, kendi fotoğrafımdan üretilmiş bir nokta bulutu ve yalnızca gerçek sonuçlarla yapıldı.',
+    'contact.cvNote': 'Türkçe · 2 sayfa',
+    'cv.href': '/assets/pdf/Adem_Batur_CV_TR.pdf',
+    'cv.file': 'Adem_Batur_CV_TR.pdf',
+    'footer.built': 'Three.js ile ve yalnızca gerçek sonuçlarla yapıldı.',
     'footer.source': 'Kaynak kodu GitHub’da',
     'present': 'devam ediyor',
-    'nowebgl': 'Tarayıcınız WebGL desteklemiyor; bu yüzden 3B portrenin sabit bir görüntüsü gösteriliyor.',
   },
 };
 
@@ -181,8 +191,8 @@ export const PROJECTS = [
     accent: '#7fb4ff',
     title: { en: 'NURON', tr: 'NURON' },
     subtitle: {
-      en: 'Perception & GPS-denied positioning for UAV imagery · TEKNOFEST 2026 AI in Aviation finalist',
-      tr: 'İHA görüntülerinde algılama ve GPS’siz konum kestirimi · TEKNOFEST 2026 Havacılıkta Yapay Zekâ finalisti',
+      en: 'Perception & GPS-denied positioning for UAV imagery · TEKNOFEST 2026 AI in Aviation finalist, 7th in the finals',
+      tr: 'İHA görüntülerinde algılama ve GPS’siz konum kestirimi · TEKNOFEST 2026 Havacılıkta Yapay Zekâ finalisti, finalde 7.',
     },
     period: { en: '2025 – 2026', tr: '2025 – 2026' },
     role: {
@@ -200,7 +210,7 @@ export const PROJECTS = [
         'Reference-object matching across RGB and thermal video (SAM 2 + DINOv3): 98.8% precision.',
         'Object detection with YOLO26 and landing-zone anomaly detection with PaDiM; vehicle-motion accuracy raised from 0.946 to 0.985.',
         'Root-cause fixes: an atomic inter-process frame hand-off cut corrupt frames from 9% to 0%; a calibration confidence gate cut the worst session’s error from 982 m to 6.4 m.',
-        'Online simulation round: 2nd place (score 61.12) in a round that drew 150+ teams; on-site finals in September 2026.',
+        'Online simulation round: 2nd place (score 61.12) in a round that drew 150+ teams; 7th in the on-site finals.',
       ],
       tr: [
         'Üç yarışma görevi tek bir kare akışında, tamamen çevrim dışı, tek bir 8 GB GPU üzerinde; kare başına 0,52–0,86 sn (zaman bütçesinin %22–36’sı).',
@@ -208,7 +218,7 @@ export const PROJECTS = [
         'RGB ve termal video arasında referans nesne eşleştirme (SAM 2 + DINOv3): %98,8 kesinlik.',
         'YOLO26 ile nesne tespiti, PaDiM ile iniş alanı anomali tespiti; araç hareketi doğruluğu 0,946’dan 0,985’e çıkarıldı.',
         'Kök neden düzeltmeleri: süreçler arası atomik kare aktarımı bozuk kareleri %9’dan %0’a indirdi; kalibrasyon güven kapısı en kötü oturumun hatasını 982 m’den 6,4 m’ye düşürdü.',
-        'Çevrim içi simülasyon turu: 150’den fazla takımın katıldığı turda 2. (puan 61,12); Eylül 2026’da yerinde final.',
+        'Çevrim içi simülasyon turu: 150’den fazla takımın katıldığı turda 2. (puan 61,12); yerinde finalde 7.',
       ],
     },
     stack: ['Python', 'PyTorch', 'YOLO26', 'DPVO', 'SAM 2.1', 'DINOv3', 'PaDiM'],
@@ -250,7 +260,7 @@ export const PROJECTS = [
     id: 'ghost-cursor',
     featured: true,
     accent: '#f3c35b',
-    title: { en: 'Ghost Cursor', tr: 'Ghost Cursor' },
+    title: { en: 'Ghost Cursor', tr: 'Hayalet İmleç' },
     subtitle: {
       en: 'Voice-operated multi-screen AI agent · TÜBİTAK 2209-B funded research project',
       tr: 'Sesle yönetilen çok ekranlı yapay zekâ ajanı · TÜBİTAK 2209-B destekli araştırma projesi',
@@ -289,8 +299,8 @@ export const PROJECTS = [
     accent: '#fbc93a',
     title: { en: 'Dotnote', tr: 'Dotnote' },
     subtitle: {
-      en: 'Note-taking app for tablets and phones — pen, audio, video and PDF on real pages',
-      tr: 'Tablet ve telefonlar için not uygulaması — kalem, ses, video ve PDF gerçek sayfalarda',
+      en: 'Note-taking app for tablets and phones — video, voice, 3D graphs, handwriting and PDF in a single note',
+      tr: 'Tablet ve telefonlar için not uygulaması — tek notta video, ses, 3B grafik, el yazısı ve PDF',
     },
     period: { en: '2026 – present', tr: '2026 – devam ediyor' },
     role: {
@@ -298,23 +308,26 @@ export const PROJECTS = [
       tr: 'Ürün sahibi ve mimar; Claude Code ajanlarını yöneterek geliştirildi. Kendi uygulama markam elifapps altında.',
     },
     summary: {
-      en: 'Flutter app with S Pen handwriting, audio and video placed on the page, A4 pages, PDF annotation, PDF/DOCX export, reminders, widgets and Google Drive backup; 10 languages including right-to-left Arabic.',
-      tr: 'S Pen el yazısı, sayfaya yerleştirilen ses ve video, A4 sayfalar, PDF üzerine not, PDF/DOCX dışa aktarma, hatırlatıcılar, widget’lar ve Google Drive yedeği; sağdan sola Arapça dâhil 10 dil.',
+      en: 'Flutter app that puts video, voice, 3D graphs, S Pen handwriting and PDF annotation in a single note, with A4 pages, PDF/DOCX export, reminders, widgets and Google Drive backup. 20 languages, on Google Play in 174 countries.',
+      tr: 'Tek notta video, ses, 3B grafik, S Pen el yazısı ve PDF üzerine not; A4 sayfalar, PDF/DOCX dışa aktarma, hatırlatıcılar, widget’lar ve Google Drive yedeği. 20 dil; Google Play’de 174 ülkede.',
     },
     bullets: {
       en: [
-        'S Pen handwriting, audio/video placed on the page, A4 pages, PDF annotation, PDF/DOCX export, reminders, home-screen widgets and Google Drive backup; 10 languages including right-to-left Arabic.',
+        'Video, voice, 3D graphs, S Pen handwriting and PDF annotation in a single note; A4 pages, PDF/DOCX export, reminders, home-screen widgets and Google Drive backup.',
+        '20 languages; on Google Play in 174 countries.',
         'Built by directing Claude Code agents: I owned the requirements, a competitor analysis of 9 apps, the architecture (a shared package reused across apps; Screen → Provider → Repository → DAO) and on-device testing.',
-        '700+ automated tests and 110+ builds tested on a tablet. I use it daily for my lecture notes; a Google Play release is planned.',
+        '700+ automated tests and 110+ builds tested on a tablet. I use it daily for my lecture notes.',
       ],
       tr: [
-        'S Pen el yazısı, sayfaya yerleştirilen ses/video, A4 sayfalar, PDF üzerine not, PDF/DOCX dışa aktarma, hatırlatıcılar, ana ekran widget’ları ve Google Drive yedeği; sağdan sola Arapça dâhil 10 dil.',
+        'Tek notta video, ses, 3B grafik, S Pen el yazısı ve PDF üzerine not; A4 sayfalar, PDF/DOCX dışa aktarma, hatırlatıcılar, ana ekran widget’ları ve Google Drive yedeği.',
+        '20 dil; Google Play’de 174 ülkede.',
         'Claude Code ajanlarını yöneterek geliştirildi: gereksinimler, 9 uygulamalık rakip analizi, mimari (uygulamalar arasında paylaşılan paket; Screen → Provider → Repository → DAO) ve cihaz üzerinde test bende.',
-        '700’den fazla otomatik test, tablette denenen 110’dan fazla derleme. Ders notlarım için her gün kullanıyorum; Google Play yayını planlanıyor.',
+        '700’den fazla otomatik test, tablette denenen 110’dan fazla derleme. Ders notlarım için her gün kullanıyorum.',
       ],
     },
     stack: ['Flutter', 'Dart', 'Riverpod', 'Drift (SQLite)', 'go_router', 'Android / Web', 'Claude Code'],
     links: [
+      { kind: 'site', url: 'https://play.google.com/store/apps/details?id=com.elif.notes', label: 'Google Play' },
       { kind: 'site', url: 'https://elifapps.com/apps/dotnote/' },
       { kind: 'site', url: 'https://elifapps.com/', label: 'elifapps.com' },
     ],
@@ -337,6 +350,95 @@ export const PROJECTS = [
       { type: 'image', src: '/assets/img/dotnote_split_view.webp', alt: { en: 'Dotnote: two notes side by side in split view', tr: 'Dotnote: bölünmüş ekranda yan yana iki not' } },
       { type: 'image', src: '/assets/img/dotnote_dark_mode.webp', alt: { en: 'Dotnote in dark mode', tr: 'Dotnote karanlık modda' } },
     ],
+  },
+  {
+    id: 'tahta',
+    featured: true,
+    accent: '#8fe3c4',
+    title: { en: 'Tahta', tr: 'Tahta' },
+    subtitle: { en: 'AI teacher that draws while it talks', tr: 'Konuşurken çizen yapay zekâ öğretmen' },
+    period: { en: '2026', tr: '2026' },
+    summary: {
+      en: 'Tahta (Turkish for “board”) explains out loud and draws at the same time, line by line, so the picture grows with the explanation. It teaches in Turkish and English.',
+      tr: 'Tahta sesli anlatır ve aynı anda satır satır çizer; resim anlatımla birlikte büyür. Türkçe ve İngilizce ders anlatır.',
+    },
+    bullets: {
+      en: [
+        'Runs on our own drawing language: a language model writes each drawing in it, and our renderer turns it into strokes played in time with the speech.',
+        'A lesson can be paused at any point, and a finished lesson replays from the start without a new model call.',
+        'Working prototype (December 2026); the code and an open specification of the drawing format will be published later.',
+      ],
+      tr: [
+        'Kendi geliştirdiğimiz çizim diliyle çalışır: dil modeli her çizimi bu dilde yazar, çizicimiz onu konuşmayla eş zamanlı çizgilere dönüştürür.',
+        'Ders istenen anda durdurulabilir; biten ders, model yeniden çağrılmadan baştan oynatılır.',
+        'Çalışan prototip (Aralık 2026); kod ve çizim biçiminin açık belirtimi daha sonra yayımlanacak.',
+      ],
+    },
+    stack: ['Claude', 'Voice', 'Own drawing language'],
+    links: [
+      { kind: 'site', url: 'https://adembtr.github.io/board/' },
+      { kind: 'code', url: 'https://github.com/adembtr/board' },
+    ],
+    cover: { type: 'tile', tile: 'board' },
+    media: [{ type: 'tile', tile: 'board', alt: { en: 'Illustration: a drawing grows on the board line by line while the teacher speaks', tr: 'İllüstrasyon: öğretmen konuşurken tahtadaki çizim satır satır büyüyor' } }],
+  },
+  {
+    id: 'fazari',
+    featured: true,
+    accent: '#ffab85',
+    title: { en: 'Fazari', tr: 'Fazari' },
+    subtitle: { en: 'SPHEREx Blink Explorer · NASA Space Apps Challenge 2026', tr: 'SPHEREx Blink Gezgini · NASA Space Apps Challenge 2026' },
+    period: { en: 'November 2026', tr: 'Kasım 2026' },
+    summary: {
+      en: 'Web tool that blinks NASA SPHEREx infrared images of the same patch of sky from different observing seasons, so moving objects such as nearby brown dwarfs and high proper-motion stars stand out.',
+      tr: 'Aynı gökyüzü parçasının farklı gözlem dönemlerinde çekilmiş NASA SPHEREx kızılötesi görüntülerini “blink” ile gösteren web aracı; yakındaki kahverengi cüceler ve yüksek öz hareketli yıldızlar gibi hareket eden cisimler göze çarpar.',
+    },
+    bullets: {
+      en: [
+        'Barnard’s Star measured at 10.36″/yr (Gaia DR3: 10.39″/yr).',
+        'For each season the viewer marks where the target should be from its Gaia DR3 position, proper motion and parallax, so real motion can be told apart from noise.',
+        'Sky explorer: search or click any point and a blink is built there in the browser; English and Turkish on every page.',
+        'Built for the “Planet X and SPHEREx” challenge of NASA Space Apps Challenge 2026.',
+      ],
+      tr: [
+        'Barnard Yıldızı ölçümü 10,36″/yıl (Gaia DR3: 10,39″/yıl).',
+        'Görüntüleyici her dönem için hedefin Gaia DR3 konumuna, öz hareketine ve paralaksına göre nerede olması gerektiğini işaretler; gerçek hareket gürültüden ayrılır.',
+        'Gökyüzü gezgini: herhangi bir noktayı arayın ya da tıklayın, blink orada tarayıcıda kurulur; her sayfa Türkçe ve İngilizce.',
+        'NASA Space Apps Challenge 2026’nın “Planet X and SPHEREx” görevi için geliştirildi.',
+      ],
+    },
+    stack: ['Python', 'Astropy', 'JavaScript', 'Gaia DR3'],
+    links: [
+      { kind: 'site', url: 'https://adembtr.github.io/fazari/' },
+      { kind: 'code', url: 'https://github.com/adembtr/fazari' },
+    ],
+    cover: { type: 'tile', tile: 'sky' },
+    media: [{ type: 'tile', tile: 'sky', alt: { en: 'Illustration: a star changes place between two observing seasons', tr: 'İllüstrasyon: bir yıldız iki gözlem dönemi arasında yer değiştiriyor' } }],
+  },
+  {
+    id: 'plate-ocr',
+    accent: '#a9e88c',
+    title: { en: 'Turkish licence-plate recognition', tr: 'Türk plaka tanıma' },
+    subtitle: { en: 'Single-pass vehicle, plate and driver detection with plate reading', tr: 'Araç, plaka ve sürücüyü tek geçişte bulan, plakayı okuyan sistem' },
+    period: { en: '2026', tr: '2026' },
+    summary: {
+      en: 'Plates are found and cropped with a YOLO model, then read with fast-plate-ocr; every result is checked against the Turkish plate format.',
+      tr: 'Plakalar YOLO modeliyle bulunup kırpılır, ardından fast-plate-ocr ile okunur; her sonuç Türk plaka biçimine göre doğrulanır.',
+    },
+    bullets: {
+      en: [
+        '3 OCR engines compared on the same 95 plate crops: fast-plate-ocr 74/95 valid reads, PaddleOCR 52/95, EasyOCR 10/95.',
+        'About 2.2 ms per plate on the CPU, which leaves the GPU free for the detector.',
+      ],
+      tr: [
+        'Aynı 95 plaka kırpıntısında 3 OCR motoru karşılaştırıldı: fast-plate-ocr 74/95 geçerli okuma, PaddleOCR 52/95, EasyOCR 10/95.',
+        'CPU’da plaka başına yaklaşık 2,2 ms; GPU dedektöre kalır.',
+      ],
+    },
+    stack: ['Python', 'Ultralytics YOLO', 'fast-plate-ocr', 'OpenCV'],
+    links: [{ kind: 'code', url: 'https://github.com/adembtr/turkish-plate-ocr' }],
+    cover: { type: 'tile', tile: 'plate' },
+    media: [{ type: 'tile', tile: 'plate', alt: { en: 'Illustration: a plate is found on a vehicle, cropped and read', tr: 'İllüstrasyon: araçta plaka bulunuyor, kırpılıyor ve okunuyor' } }],
   },
   {
     id: 'arc-agi3',
@@ -477,21 +579,37 @@ export const PROJECTS = [
 // ---------------------------------------------------------------------------- experience
 export const EXPERIENCE = [
   {
+    when: { en: 'November 2026 – present', tr: 'Kasım 2026 – devam ediyor' },
+    title: { en: 'Founder — Nurelif', tr: 'Kurucu — Nurelif' },
+    url: 'https://www.linkedin.com/company/nurelif',
+    org: { en: 'Technology and software company', tr: 'Teknoloji ve yazılım şirketi' },
+  },
+  {
+    when: { en: 'December 2026 – present', tr: 'Aralık 2026 – devam ediyor' },
+    title: { en: 'Machine-Learning Trainer — asphalt rutting prediction research', tr: 'Makine Öğrenmesi Eğitmeni — Asfalt tekerlek izi tahmini araştırması' },
+    org: { en: 'with Prof. Dr. Cemil Öz', tr: 'Prof. Dr. Cemil Öz ile' },
+    orgUrl: { en: 'https://coz.sakarya.edu.tr/en', tr: 'https://coz.sakarya.edu.tr/tr/apersonel/profil' },
+    text: {
+      en: 'English-language training in linear regression, XGBoost and deep neural networks (DNN) for a PhD student.',
+      tr: 'Doktora öğrencisine İngilizce doğrusal regresyon, XGBoost ve derin sinir ağları (DNN) eğitimi.',
+    },
+  },
+  {
     when: { en: 'June 2026 – present', tr: 'Haziran 2026 – devam ediyor' },
     title: { en: 'Principal Investigator — TÜBİTAK 2209-B research project', tr: 'Proje Yürütücüsü — TÜBİTAK 2209-B araştırma projesi' },
     org: { en: 'TÜBİTAK · part-time · Sakarya, hybrid', tr: 'TÜBİTAK · yarı zamanlı · Sakarya, hibrit' },
     text: {
       en: 'Leading “Ghost Cursor”, an industry-oriented undergraduate research project: an AI agent that operates multiple screens from voice commands (Whisper → LLM planning → UI automation). Responsible for the system design and implementation, the budget and the reports to TÜBİTAK.',
-      tr: '“Ghost Cursor” sanayiye yönelik lisans araştırma projesini yürütüyorum: sesli komutlarla birden fazla ekranı yöneten yapay zekâ ajanı (Whisper → LLM planlama → arayüz otomasyonu). Sistem tasarımı ve uygulaması, bütçe ve TÜBİTAK raporları benim sorumluluğumda.',
+      tr: '“Hayalet İmleç” (Ghost Cursor) sanayiye yönelik lisans araştırma projesini yürütüyorum: sesli komutlarla birden fazla ekranı yöneten yapay zekâ ajanı (Whisper → LLM planlama → arayüz otomasyonu). Sistem tasarımı ve uygulaması, bütçe ve TÜBİTAK raporları benim sorumluluğumda.',
     },
   },
   {
     when: { en: 'March – September 2026', tr: 'Mart – Eylül 2026' },
     title: { en: 'Team Captain & AI Developer — Team NURON', tr: 'Takım Kaptanı ve Yapay Zekâ Geliştiricisi — NURON Takımı' },
-    org: { en: 'TEKNOFEST 2026 Artificial Intelligence in Aviation · finalist', tr: 'TEKNOFEST 2026 Havacılıkta Yapay Zekâ · finalist' },
+    org: { en: 'TEKNOFEST 2026 Artificial Intelligence in Aviation · finalist, 7th in the finals', tr: 'TEKNOFEST 2026 Havacılıkta Yapay Zekâ · finalist, finalde 7.' },
     text: {
-      en: 'Selected the models and wrote the algorithms for all three tasks, solved on one frame stream, fully offline on a single 8 GB GPU. 2nd in the online simulation round (score 61.12); on-site finals in September 2026.',
-      tr: 'Üç görevin tamamı için modelleri seçtim ve algoritmaları yazdım; tek kare akışında, tamamen çevrim dışı, tek bir 8 GB GPU’da. Çevrim içi simülasyon turunda 2. (puan 61,12); Eylül 2026’da yerinde final.',
+      en: 'Selected the models and wrote the algorithms for all three tasks, solved on one frame stream, fully offline on a single 8 GB GPU. 2nd in the online simulation round (score 61.12); 7th in the on-site finals.',
+      tr: 'Üç görevin tamamı için modelleri seçtim ve algoritmaları yazdım; tek kare akışında, tamamen çevrim dışı, tek bir 8 GB GPU’da. Çevrim içi simülasyon turunda 2. (puan 61,12); yerinde finalde 7.',
     },
   },
   {
@@ -520,17 +638,8 @@ export const EDUCATION = [
     title: { en: 'B.Sc. Computer Engineering', tr: 'Lisans, Bilgisayar Mühendisliği' },
     org: { en: 'Sakarya University · GPA 3.48 / 4.00', tr: 'Sakarya Üniversitesi · GNO 3,48 / 4,00' },
     text: {
-      en: 'High Honor List (Fall 2024–25, Fall 2025–26) and Honor List (Spring 2024–25, Spring 2025–26). Courses: Data Structures, Database Management Systems, Object-Oriented Programming, Introduction to Programming (C++), Web Technologies, Automatic Control.',
-      tr: 'Yüksek Onur Listesi (2024–25 Güz, 2025–26 Güz) ve Onur Listesi (2024–25 Bahar, 2025–26 Bahar). Dersler: Veri Yapıları, Veri Tabanı Yönetim Sistemleri, Nesneye Yönelik Programlama, Programlamaya Giriş (C++), Web Teknolojileri, Otomatik Kontrol.',
-    },
-  },
-  {
-    when: { en: '2026 – 2028', tr: '2026 – 2028' },
-    title: { en: 'Minor — Electrical & Electronics Engineering: Control and Automation', tr: 'Yan Dal — Elektrik-Elektronik Mühendisliği: Kontrol ve Otomasyon' },
-    org: { en: 'Sakarya University', tr: 'Sakarya Üniversitesi' },
-    text: {
-      en: 'Taken alongside the B.Sc. to build the control side of robotics. Coursework includes Automatic Control and its laboratory.',
-      tr: 'Robotiğin kontrol tarafını kurmak için lisansla birlikte alınıyor. Dersler arasında Otomatik Kontrol ve laboratuvarı var.',
+      en: 'High Honor List (Fall 2024–25, Fall 2025–26) and Honor List (Spring 2024–25, Spring 2025–26). Relevant courses and study areas: Data Structures · Programming in C and C++ · Python · Machine Learning · Deep Learning · Reinforcement Learning.',
+      tr: 'Yüksek Onur Listesi (2024–25 Güz, 2025–26 Güz) ve Onur Listesi (2024–25 Bahar, 2025–26 Bahar). İlgili dersler ve çalışma alanları: Veri Yapıları · C ve C++ ile Programlama · Python · Makine Öğrenmesi · Derin Öğrenme · Pekiştirmeli Öğrenme.',
     },
   },
   {
@@ -544,44 +653,125 @@ export const EDUCATION = [
   },
 ];
 
-export const HONORS = [
+// ---------------------------------------------------------------------------- competitions
+const AI_AVIATION = {
+  en: 'https://www.teknofest.org/en/competitions/artificial-intelligence-in-aviation-competition/',
+  tr: 'https://www.teknofest.org/tr/yarismalar/havacilikta-yapay-zeka-yarismasi/',
+};
+export const COMP_2026 = [
   {
-    when: { en: 'July 2026', tr: 'Temmuz 2026' },
-    title: { en: 'TEKNOFEST 2026 Artificial Intelligence in Aviation — Finalist', tr: 'TEKNOFEST 2026 Havacılıkta Yapay Zekâ — Finalist' },
-    org: { en: 'TEKNOFEST', tr: 'TEKNOFEST' },
+    when: { en: '2026', tr: '2026' },
+    title: { en: 'TEKNOFEST 2026 AI in Aviation — Finalist, 7th in the finals', tr: 'TEKNOFEST 2026 Havacılıkta Yapay Zekâ — Finalist, finalde 7.' },
+    url: AI_AVIATION,
+    org: { en: 'Team NURON · captain', tr: 'NURON takımı · kaptan' },
     text: {
-      en: 'Team NURON (captain): 2nd place in the online simulation round (score 61.12) and qualified for the on-site finals.',
-      tr: 'NURON takımı (kaptan): çevrim içi simülasyon turunda 2. (puan 61,12) ve yerinde finallere katılım hakkı.',
+      en: 'Model selection and algorithm development; 2nd in the online simulation round (score 61.12).',
+      tr: 'Model seçimi ve algoritmaların yazımı; çevrim içi simülasyon aşamasında 2. (puan 61,12).',
     },
   },
   {
-    when: { en: 'June 2026', tr: 'Haziran 2026' },
-    title: { en: 'TÜBİTAK 2209-B Industry-Oriented Undergraduate Research Grant', tr: 'TÜBİTAK 2209-B Sanayiye Yönelik Lisans Araştırma Desteği' },
-    org: { en: 'TÜBİTAK', tr: 'TÜBİTAK' },
-    text: {
-      en: 'Funded project “Ghost Cursor”: an AI agent that operates multiple screens from voice commands. Principal investigator.',
-      tr: 'Desteklenen proje “Ghost Cursor”: sesli komutlarla birden fazla ekranı yöneten yapay zekâ ajanı. Proje yürütücüsü.',
+    when: { en: 'November 2026', tr: 'Kasım 2026' },
+    title: { en: 'NASA Space Apps Challenge 2026 — Galactic Problem Solver certificate', tr: 'NASA Space Apps Challenge 2026 — “Galactic Problem Solver” sertifikası' },
+    url: 'https://www.spaceappschallenge.org/',
+    org: { en: 'Project: Fazari, SPHEREx Blink Explorer', tr: 'Proje: Fazari, SPHEREx Blink Gezgini' },
+  },
+  {
+    when: { en: '2026', tr: '2026' },
+    title: { en: 'TEKNOFEST 2026 5G & AI Smart Road Safety', tr: 'TEKNOFEST 2026 5G ve Yapay Zekâ ile Akıllı Yol Güvenliği' },
+    url: {
+      en: 'https://www.teknofest.org/en/competitions/5g-artificial-intelligence-smart-road-safety-competition/',
+      tr: 'https://teknofest.org/tr/yarismalar/5g-yapay-zeka-ile-akilli-yol-guvenligi-yarismasi/',
     },
+    org: { en: 'Team NURON · AI & computer vision developer', tr: 'NURON takımı · yapay zekâ ve bilgisayarlı görü geliştiricisi' },
+  },
+];
+
+const ONGOING = { en: '2027 (ongoing)', tr: '2027 (devam ediyor)' };
+export const COMP_2027 = [
+  {
+    when: ONGOING,
+    title: { en: 'TEKNOFEST 2027 AI in Aviation', tr: 'TEKNOFEST 2027 Havacılıkta Yapay Zekâ' },
+    url: AI_AVIATION,
+  },
+  {
+    when: ONGOING,
+    title: { en: 'TEKNOFEST 2027 International UAV Competition — Rotary Wing', tr: 'TEKNOFEST 2027 Uluslararası İnsansız Hava Aracı Yarışması — Döner Kanat' },
+    url: {
+      en: 'https://www.teknofest.org/en/competitions/international-unmanned-aerial-vehicle-competition/',
+      tr: 'https://teknofest.org/tr/yarismalar/uluslararasi-insansiz-hava-araci-yarismasi/',
+    },
+    text: {
+      en: 'Fully autonomous multicopter of our own design; targets found by image processing.',
+      tr: 'Kendi tasarımımız tam otonom multikopter; hedefler görüntü işlemeyle bulunur.',
+    },
+  },
+  {
+    when: ONGOING,
+    title: { en: 'TEKNOFEST 2027 Rocket Competition — A2 Mid-Altitude (≥ 8,000 ft)', tr: 'TEKNOFEST 2027 Roket Yarışması — A2 Orta İrtifa (en az 8.000 ft)' },
+    url: { en: 'https://www.teknofest.org/en/competitions/rocket-competition/', tr: 'https://www.teknofest.org/tr/yarismalar/roket-yarismasi/' },
+    text: {
+      en: 'Responsible for the embedded flight software (team Skyforce-F Aerospace).',
+      tr: 'Gömülü uçuş yazılımı sorumlusu (Skyforce-F Aerospace takımı).',
+    },
+  },
+];
+
+// ---------------------------------------------------------------------------- grants, programmes & honors
+export const HONORS = [
+  {
+    when: { en: 'June 2026', tr: 'Haziran 2026' },
+    title: { en: 'TÜBİTAK 2209-B Industry-Oriented Research Grant — funded', tr: 'TÜBİTAK 2209-B Sanayiye Yönelik Araştırma Projesi — desteklendi' },
+    url: 'https://tubitak.gov.tr/tr/burslar/lisans-onlisans/destek-programlari/2209-b-universite-ogrencileri-sanayiye-yonelik-arastirma-projeleri-destegi-programi',
+    org: { en: 'Principal investigator · advisor Prof. Dr. Cemil Öz · industry advisor Datazza', tr: 'Proje yürütücüsü · danışman Prof. Dr. Cemil Öz · sanayi danışmanı Datazza' },
+    text: {
+      en: '“Ghost Cursor”, an AI assistant that controls multiple screens by voice.',
+      tr: '“Hayalet İmleç” (Ghost Cursor): birden çok ekranı sesle yöneten yapay zekâ yardımcısı.',
+    },
+  },
+  {
+    when: { en: '2026 – 2027', tr: '2026 – 2027' },
+    title: { en: 'Türkiye Siber Vatan Program 2027 — accepted', tr: 'Türkiye Siber Vatan Programı 2027 — kabul edildi' },
+    url: 'https://sibervatan.org/',
+    text: { en: 'Cybersecurity training (Sakarya cohort).', tr: 'Siber güvenlik eğitimi (Sakarya grubu).' },
+  },
+  {
+    when: { en: '2026', tr: '2026' },
+    title: { en: 'Anthropic security access programme — accepted', tr: 'Anthropic güvenlik erişim programı — kabul edildi' },
+    url: 'https://www.anthropic.com/',
+    text: { en: 'Access to the Claude Mythos 5.2 model.', tr: 'Claude Mythos 5.2 modeline erişim.' },
   },
   {
     when: { en: 'Fall 2024–25 · Fall 2025–26', tr: '2024–25 Güz · 2025–26 Güz' },
     title: { en: 'High Honor Certificate (Yüksek Onur Belgesi)', tr: 'Yüksek Onur Belgesi' },
     org: { en: 'Sakarya University', tr: 'Sakarya Üniversitesi' },
-    text: { en: '', tr: '' },
   },
   {
     when: { en: 'Spring 2024–25 · Spring 2025–26', tr: '2024–25 Bahar · 2025–26 Bahar' },
     title: { en: 'Honor Certificate (Onur Belgesi)', tr: 'Onur Belgesi' },
     org: { en: 'Sakarya University', tr: 'Sakarya Üniversitesi' },
-    text: { en: '', tr: '' },
   },
 ];
 
 export const SKILLS = [
-  { group: { en: 'Programming', tr: 'Programlama' }, items: ['Python', 'C++', 'Dart', 'JavaScript', 'SQL', 'C', 'C#', 'Java'] },
-  { group: { en: 'AI & vision', tr: 'Yapay zekâ ve görü' }, items: ['PyTorch', 'OpenCV', 'Ultralytics YOLO', 'SAM 2', 'DINOv3', 'Visual odometry (DPVO)', 'Kalman filtering'] },
-  { group: { en: 'Agents & LLMs', tr: 'Ajanlar ve LLM' }, items: ['LLM agents', 'RAG', 'Whisper', 'Z3', 'Claude Code'] },
-  { group: { en: 'Mobile, web & data', tr: 'Mobil, web ve veri' }, items: ['Flutter', 'Riverpod', 'HTML / CSS / JS', 'Streamlit', 'PostgreSQL', 'SQLite', 'ChromaDB', 'FAISS'] },
-  { group: { en: 'Tools', tr: 'Araçlar' }, items: ['Git / GitHub', 'Linux', 'CUDA', 'Conda', 'Android SDK / adb', 'n8n', 'LaTeX', 'Arduino'] },
-  { group: { en: 'Languages', tr: 'Diller' }, items: [{ en: 'Turkish — native', tr: 'Türkçe — ana dil' }, { en: 'English — professional working proficiency', tr: 'İngilizce — profesyonel çalışma yetkinliği' }] },
+  { group: { en: 'Programming', tr: 'Programlama' }, items: ['Python', 'C++', 'C', 'Rust', 'Dart', 'JavaScript', 'SQL', 'C#', 'Java'] },
+  { group: { en: 'AI & vision', tr: 'Yapay zekâ ve görü' }, items: ['PyTorch', 'OpenCV', 'Ultralytics YOLO', 'SAM 2', 'DINOv3', 'Visual odometry (DPVO)', 'OCR', 'XGBoost', 'SHAP', 'Kalman filtering'] },
+  { group: { en: 'Agents & LLMs', tr: 'Ajanlar ve LLM' }, items: [{ en: 'LLM integration', tr: 'LLM entegrasyonu' }, { en: 'AI coding agents', tr: 'Yapay zekâ kodlama ajanları' }, 'Claude Code', 'RAG', 'Whisper', 'Z3'] },
+  { group: { en: 'Mobile, web & data', tr: 'Mobil, web ve veri' }, items: ['Flutter', 'Riverpod', 'HTML / CSS / JS', 'Streamlit', 'PostgreSQL', 'SQLite', 'ChromaDB', 'FAISS', 'Astropy'] },
+  { group: { en: 'Tools', tr: 'Araçlar' }, items: ['Git / GitHub', 'Linux', 'CUDA', 'Conda', 'Android SDK / adb', 'LaTeX', 'n8n', 'Arduino'] },
+  { group: { en: 'Languages', tr: 'Diller' }, items: [{ en: 'Turkish — native', tr: 'Türkçe — ana dil' }, { en: 'English — conversational and working proficiency', tr: 'İngilizce — konuşma ve çalışma düzeyi' }] },
 ];
+
+// ---------------------------------------------------------------------------- other work (short lines under the project grid)
+const NT = ' target="_blank" rel="noopener"';
+export const OTHER_WORK = {
+  en: [
+    `Live view of AI agent sessions on a 282K-node <a href="https://github.com/Graphify-Labs/graphify"${NT}>Graphify</a> graph of my own codebases.`,
+    `<a href="https://github.com/adembtr/myVideoGenerator"${NT}>n8n automation</a>.`,
+    `All <a href="https://github.com/adembtr"${NT}>27 public repositories</a> on GitHub.`,
+  ],
+  tr: [
+    `Kendi kod tabanlarımın 282 bin düğümlü <a href="https://github.com/Graphify-Labs/graphify"${NT}>Graphify</a> grafiği üzerinde yapay zekâ ajan oturumlarının canlı görünümü.`,
+    `<a href="https://github.com/adembtr/myVideoGenerator"${NT}>n8n otomasyonu</a>.`,
+    `GitHub’da <a href="https://github.com/adembtr"${NT}>27 açık depo</a>.`,
+  ],
+};

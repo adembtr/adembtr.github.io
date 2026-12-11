@@ -21,7 +21,7 @@
   <meta property="og:image" content="https://adembtr.github.io/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Point-cloud portrait of Adem Batur with his name and tagline">
+  <meta property="og:image:alt" content="Adem Batur — name and tagline over a point-cloud landscape with a gold flight path">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="tr_TR">
   <meta name="twitter:card" content="summary_large_image">
@@ -32,8 +32,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="preload" href="/assets/cloud/portrait_100k.bin" as="fetch" crossorigin media="(min-width: 761px)">
-  <link rel="preload" href="/assets/cloud/portrait_60k.bin" as="fetch" crossorigin media="(max-width: 760px)">
 
   <script type="application/ld+json">
   {
@@ -79,7 +77,7 @@
       <button class="lang" id="langToggle" type="button" aria-label="Switch language to Turkish" data-i18n-attr="aria-label:nav.langAria">
         <span aria-hidden="true" class="lang-dot"></span><span data-i18n="nav.lang">Türkçe</span>
       </button>
-      <a class="btn btn-ghost btn-sm" href="/assets/pdf/Adem_Batur_CV.pdf" download="Adem_Batur_CV.pdf" data-i18n="nav.cv">CV</a>
+      <a class="btn btn-ghost btn-sm" href="/assets/pdf/Adem_Batur_CV.pdf" download="Adem_Batur_CV.pdf" data-i18n="nav.cv" data-i18n-attr="href:cv.href,download:cv.file">CV</a>
     </div>
   </header>
 
@@ -87,8 +85,6 @@
     <section class="hero" id="top" aria-labelledby="heroName">
       <div class="hero-canvas" id="heroCanvasWrap">
         <canvas id="heroCanvas" aria-hidden="true"></canvas>
-        <img id="heroFallback" class="hero-fallback" data-src="/assets/img/portrait_cloud.webp" width="760" height="760"
-             alt="Point-cloud portrait of Adem Batur built from a photo with monocular depth estimation" data-i18n-attr="alt:hero.alt" hidden>
       </div>
       <div class="hero-copy" id="heroCopy">
         <p class="kicker" data-i18n="hero.kicker">Sakarya University · Computer Engineering · Türkiye</p>
@@ -97,18 +93,16 @@
         <p class="hero-sub" data-i18n="hero.sub">Third-year Computer Engineering student. I build the pieces a humanoid robot needs — perception, self-localisation and agents that act — and measure every fix.</p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="#projects" data-i18n="hero.cta1">See projects</a>
-          <a class="btn btn-ghost" href="/assets/pdf/Adem_Batur_CV.pdf" download="Adem_Batur_CV.pdf" data-i18n="hero.cta2">Download CV</a>
+          <a class="btn btn-ghost" href="/assets/pdf/Adem_Batur_CV.pdf" download="Adem_Batur_CV.pdf" data-i18n="hero.cta2" data-i18n-attr="href:cv.href,download:cv.file">Download CV</a>
         </div>
       </div>
-      <p class="hero-hint" id="heroHint" data-i18n="hero.hint" hidden>Move your pointer to turn the portrait</p>
-      <p class="hero-nowebgl" id="heroNoWebgl" data-i18n="nowebgl" hidden>Your browser does not support WebGL, so here is a still image of the 3D portrait.</p>
       <a class="scroll-cue" href="#highlights"><span data-i18n="hero.scroll">Scroll</span><i aria-hidden="true"></i></a>
     </section>
 
     <section class="highlights" id="highlights" aria-labelledby="hlTitle">
       <h2 id="hlTitle" class="visually-hidden" data-i18n="hl.title">Highlights</h2>
       <ul class="hl-grid">
-        <li class="hl reveal"><strong data-i18n="hl.1v">Finalist</strong><span data-i18n="hl.1l">TEKNOFEST 2026 AI in Aviation · Team NURON, captain</span></li>
+        <li class="hl reveal"><strong data-i18n="hl.1v">Finalist</strong><span data-i18n="hl.1l">TEKNOFEST 2026 AI in Aviation · 7th in the finals · Team NURON, captain</span></li>
         <li class="hl reveal"><strong data-i18n="hl.2v">2nd</strong><span data-i18n="hl.2l">online simulation round, which drew 150+ teams</span></li>
         <li class="hl reveal"><strong data-i18n="hl.3v">~1.6 m</strong><span data-i18n="hl.3l">horizontal error over 1,800 GPS-denied frames</span></li>
         <li class="hl reveal"><strong data-i18n="hl.4v">98.8%</strong><span data-i18n="hl.4l">RGB–thermal reference-matching precision</span></li>
@@ -126,7 +120,7 @@
       <div class="about-grid">
         <div class="about-text reveal">
           <img class="about-photo" src="/assets/img/portrait.webp" width="720" height="720" alt="Adem Batur, portrait photo" data-i18n-attr="alt:about.photoAlt" loading="lazy">
-          <p data-i18n="about.p1"></p>
+          <p data-i18n-html="about.p1"></p>
           <p data-i18n="about.p2"></p>
           <p data-i18n="about.p3"></p>
         </div>
@@ -144,6 +138,10 @@
         <p class="lead" data-i18n="projects.sub">Each card opens a detail view with real results, media and the code when it is public.</p>
       </div>
       <div class="project-grid" id="projectGrid"></div>
+      <div class="other-work reveal">
+        <h3 data-i18n="projects.other">Other work</h3>
+        <ul id="otherWork"></ul>
+      </div>
     </section>
 
     <section class="section experience" id="experience" aria-labelledby="expTitle">
@@ -152,6 +150,23 @@
         <h2 id="expTitle" data-i18n="exp.title">Where the work happened.</h2>
       </div>
       <ol class="timeline" id="expList"></ol>
+    </section>
+
+    <section class="section competitions" id="competitions" aria-labelledby="compTitle">
+      <div class="section-head reveal">
+        <p class="kicker" data-i18n="comp.kicker">Competitions</p>
+        <h2 id="compTitle" data-i18n="comp.title">Results, and what comes next.</h2>
+      </div>
+      <div class="two-col">
+        <div class="col">
+          <p class="col-title" data-i18n="comp.2026">2026 results</p>
+          <ol class="timeline compact" id="comp2026List"></ol>
+        </div>
+        <div class="col">
+          <p class="col-title" data-i18n="comp.2027">2027 · in preparation</p>
+          <ol class="timeline compact" id="comp2027List"></ol>
+        </div>
+      </div>
     </section>
 
     <div class="section two-col" id="education-honors">
@@ -164,8 +179,8 @@
       </section>
       <section class="col" id="honors" aria-labelledby="honorsTitle">
         <div class="section-head reveal">
-          <p class="kicker" data-i18n="honors.kicker">Honors</p>
-          <h2 id="honorsTitle" data-i18n="honors.title">Honors &amp; awards</h2>
+          <p class="kicker" data-i18n="honors.kicker">Grants &amp; honors</p>
+          <h2 id="honorsTitle" data-i18n="honors.title">Grants, programmes &amp; honors</h2>
         </div>
         <ol class="timeline compact" id="honorList"></ol>
       </section>
@@ -191,15 +206,15 @@
           <li><a class="contact-card" href="https://elifapps.com/" target="_blank" rel="noopener"><span class="cc-label">Apps</span><span class="cc-value">elifapps.com</span></a></li>
         </ul>
         <div class="contact-cv">
-          <a class="btn btn-primary btn-lg" href="/assets/pdf/Adem_Batur_CV.pdf" download="Adem_Batur_CV.pdf" data-i18n="contact.cv">Download CV (PDF)</a>
-          <span class="muted small" data-i18n="contact.cvNote">English · 1 page · no phone number</span>
+          <a class="btn btn-primary btn-lg" href="/assets/pdf/Adem_Batur_CV.pdf" download="Adem_Batur_CV.pdf" data-i18n="contact.cv" data-i18n-attr="href:cv.href,download:cv.file">Download CV (PDF)</a>
+          <span class="muted small" data-i18n="contact.cvNote">English · 2 pages</span>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <p>© <span id="year">2026</span> Adem Batur · <span data-i18n="footer.built">Built with Three.js, a point cloud of my own photo and real results only.</span></p>
+    <p>© <span id="year">2026</span> Adem Batur · <span data-i18n="footer.built">Built with Three.js and real results only.</span></p>
     <p><a href="https://github.com/adembtr/adembtr.github.io" target="_blank" rel="noopener" data-i18n="footer.source">Source on GitHub</a></p>
   </footer>
 
