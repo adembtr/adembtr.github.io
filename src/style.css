@@ -335,7 +335,7 @@ h3 { font-size: clamp(20px, 1.9vw, 24px); }
 .dlg-head {
   position: sticky; top: 0; z-index: 2;
   display: flex; align-items: flex-start; justify-content: space-between; gap: 16px;
-  padding: 24px 28px 16px; background: linear-gradient(var(--bg) 75%, rgba(255, 255, 255, 0));
+  padding: 24px 28px 16px; background: var(--bg);
 }
 .dlg-head h3 { font-size: clamp(28px, 3.2vw, 40px); letter-spacing: -0.02em; }
 .dlg-head .sub { color: var(--fg-2); margin: 8px 0 0; font-size: 15px; }
