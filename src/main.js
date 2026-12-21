@@ -1,7 +1,6 @@
 import './style.css';
 import { UI, PROJECTS, EXPERIENCE, EDUCATION, COMP_2026, COMP_2027, HONORS, SKILLS, OTHER_WORK } from './content.js';
 import { tileSVG } from './tiles.js';
-import { initHero } from './hero.js';
 
 // ------------------------------------------------------------------ i18n
 let lang = 'en';
@@ -289,17 +288,8 @@ onScrollNav();
 $('#year').textContent = String(new Date().getFullYear());
 
 // ------------------------------------------------------------------ hero
-// capture modes used by tools/qa.mjs to render the OG image and the static fallback
+// capture mode used to render the OG image (/?og=1)
 if (location.search.includes('og=1')) document.documentElement.classList.add('og');
-if (location.search.includes('cloudshot=1')) document.documentElement.classList.add('cloudshot');
-const heroCanvas = $('#heroCanvas');
-const heroWrap = $('#heroCanvasWrap');
-window.__hero = { ready: false };
-initHero({
-  canvas: heroCanvas,
-  wrap: heroWrap,
-  onReady: () => { window.__hero.ready = true; },
-  // without WebGL the hero keeps its CSS gradient and grid
-  onNoWebGL: () => { window.__hero.ready = true; window.__hero.fallback = true; },
-}).then((api) => { window.__hero.api = api; })
-  .catch((e) => { console.warn('hero background unavailable', e); window.__hero.ready = true; });
+// Since 2026-12-21 the hero shows Adem's tree photo instead of the WebGL point cloud (src/hero.js is kept,
+// no longer imported, so three.js is not downloaded). qa tools wait on this flag.
+window.__hero = { ready: true, photo: true };

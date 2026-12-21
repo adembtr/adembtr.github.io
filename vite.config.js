@@ -10,10 +10,7 @@ export default defineConfig({
     target: 'es2020',
     sourcemap: false,
     assetsInlineLimit: 4096,
-    rollupOptions: {
-      output: {
-        manualChunks: { three: ['three'] },
-      },
-    },
+    // three.js had its own chunk for the point-cloud hero; since 2026-12-21 the hero is a photo and three is not imported.
+    // If src/hero.js comes back, restore: rollupOptions: { output: { manualChunks: { three: ['three'] } } }
   },
 });

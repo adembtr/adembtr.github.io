@@ -176,24 +176,31 @@ h3 { font-size: clamp(20px, 1.9vw, 24px); }
   margin: 0 0 28px;
 }
 .hero-cta { display: flex; gap: 10px; flex-wrap: wrap; }
-.hero-canvas {
+/* the tree photo (Adem 12-21; it replaced the black point-cloud panel). The frame changes shape with the screen
+   and the photo is cropped around the tree: wide on desktop, 16:10 on tablets, 4:3 on phones. */
+.hero-media {
   position: relative;
   width: min(var(--max), 100% - 2 * var(--gutter));
-  height: clamp(340px, 58vh, 640px);
+  aspect-ratio: 2 / 1;
   margin: clamp(48px, 8vh, 88px) auto 0;
   border-radius: 20px;
   overflow: hidden;
-  isolation: isolate;
-  /* what you see before WebGL starts, and the whole panel without WebGL */
-  background: radial-gradient(120% 90% at 50% 0%, #1b1b1b 0%, #060606 62%), #060606;
+  /* sky-to-grass colours while the photo loads */
+  background: linear-gradient(180deg, #8fb3d6 0%, #c9dbe9 62%, #6f9f3c 86%, #5b8f2e 100%);
 }
-.hero-canvas canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: pan-y; }
+.hero-media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; display: block; }
+@media (max-width: 1023px) {
+  .hero-media { aspect-ratio: 16 / 10; }
+}
 @media (max-width: 760px) {
   .hero { padding-top: calc(var(--nav-h) + 40px); }
   .hero-copy .kicker { margin-bottom: 18px; }
   .hero-statement { font-size: clamp(28px, 7.4vw, 40px); line-height: 1.14; margin-bottom: 22px; }
   .hero-tagline { font-size: 12px; margin-bottom: 22px; }
-  .hero-canvas { height: 340px; border-radius: 16px; margin-top: 40px; }
+  .hero-media { border-radius: 16px; margin-top: 40px; }
+}
+@media (max-width: 640px) {
+  .hero-media { aspect-ratio: 4 / 3; }
 }
 
 /* ---------------------------------------------------------------- highlights */
@@ -461,12 +468,13 @@ h3 { font-size: clamp(20px, 1.9vw, 24px); }
 /* ---------------------------------------------------------------- capture modes (tools/qa.mjs, og.png) */
 html.og .nav, html.og .skip, html.og .highlights, html.og .hero-sub, html.og .hero-cta,
 html.og .scroll-cue, html.og .hero-hint { display: none; }
-html.og .hero { height: 100vh; padding: 60px 72px; display: flex; flex-direction: column; }
+html.og .hero { height: 100vh; padding: 44px 64px; display: flex; flex-direction: column; }
 html.og .hero-copy { width: auto; margin: 0; }
-html.og .hero-copy .kicker { margin-bottom: 18px; }
-html.og .hero-statement { font-size: 92px; margin: 0 0 16px; }
-html.og .hero-tagline { font-size: 19px; margin: 0; }
-html.og .hero-canvas { flex: 1; width: auto; height: auto; margin: 36px 0 0; }
+html.og .hero-copy .kicker { display: none; }
+html.og .hero-statement { font-size: 76px; margin: 0 0 14px; }
+html.og .hero-tagline { font-size: 18px; margin: 0; }
+html.og .hero-media { flex: 1; width: auto; height: auto; aspect-ratio: auto; margin: 28px 0 0; }
+html.og .hero-media img { object-position: 50% 75%; }   /* the whole tree fits the wide link-preview strip */
 html.cloudshot, html.cloudshot body, html.cloudshot .hero, html.cloudshot .hero-canvas { background: transparent !important; }
 html.cloudshot .hero { padding: 0; }
 html.cloudshot .hero-canvas { position: fixed; inset: 0; width: auto; height: auto; margin: 0; border-radius: 0; }
