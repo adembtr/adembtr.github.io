@@ -242,7 +242,7 @@ h3 { font-size: clamp(20px, 1.9vw, 24px); }
 .about-text p:first-of-type { color: var(--fg); }
 .about-photo {
   float: left; width: 84px; height: 84px; border-radius: 50%; object-fit: cover; margin: 4px 20px 8px 0;
-  border: 1px solid var(--line); filter: grayscale(1) contrast(1.05);
+  border: 1px solid var(--line);
 }
 .about-card {
   margin: 0; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line);
@@ -251,7 +251,7 @@ h3 { font-size: clamp(20px, 1.9vw, 24px); }
 .about-card-link { display: block; transition: opacity 0.2s; }
 .about-card-link:hover { opacity: 0.94; }
 .about-card-link:focus-visible { outline-offset: -3px; }
-.about-card img { width: 100%; height: auto; filter: grayscale(1); }
+.about-card img { width: 100%; height: auto; }
 .about-card figcaption { padding: 12px 16px; font-size: 13px; color: var(--muted); background: var(--bg); border-top: 1px solid var(--line); }
 @media (max-width: 860px) { .about-grid { grid-template-columns: 1fr; } }
 
@@ -281,12 +281,9 @@ h3 { font-size: clamp(20px, 1.9vw, 24px); }
 .project-card .cover .tile { width: 100%; height: 100%; }
 .project-card .cover img, .project-card .cover video, .project-card .cover svg {
   width: 100%; height: 100%; object-fit: cover; display: block;
-  transition: transform 0.8s var(--ease), filter 0.6s var(--ease);
+  transition: transform 0.8s var(--ease);
 }
-/* photos and clips stay black-and-white in the grid and take their colour back on hover */
-.project-card .cover img, .project-card .cover video { filter: grayscale(1) contrast(1.04); }
-.project-card:hover .cover img, .project-card:hover .cover video,
-.project-card:focus-within .cover img, .project-card:focus-within .cover video { filter: none; }
+/* photos and clips keep their own colours (Adem 12-21); only the page chrome is black and white */
 .project-card:hover .cover img, .project-card:hover .cover video, .project-card:hover .cover svg { transform: scale(1.03); }
 .project-card .badge {
   position: absolute; top: 12px; left: 12px; z-index: 1;
