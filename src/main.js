@@ -294,7 +294,6 @@ if (location.search.includes('og=1')) document.documentElement.classList.add('og
 if (location.search.includes('cloudshot=1')) document.documentElement.classList.add('cloudshot');
 const heroCanvas = $('#heroCanvas');
 const heroWrap = $('#heroCanvasWrap');
-const heroCopy = $('#heroCopy');
 window.__hero = { ready: false };
 initHero({
   canvas: heroCanvas,
@@ -304,10 +303,3 @@ initHero({
   onNoWebGL: () => { window.__hero.ready = true; window.__hero.fallback = true; },
 }).then((api) => { window.__hero.api = api; })
   .catch((e) => { console.warn('hero background unavailable', e); window.__hero.ready = true; });
-
-// fade the hero copy as the page scrolls
-addEventListener('scroll', () => {
-  const k = Math.min(1, scrollY / (innerHeight * 0.6));
-  heroCopy.style.opacity = String(1 - k * 0.9);
-  heroCopy.style.transform = `translateY(${k * -24}px)`;
-}, { passive: true });

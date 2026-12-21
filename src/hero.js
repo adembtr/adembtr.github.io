@@ -1,5 +1,6 @@
-// Hero background: a point-cloud landscape seen from a drone, flowing towards the viewer, with a gold flight
+// Hero panel: a point-cloud landscape seen from a drone, flowing towards the viewer, with a white flight
 // path, a slow LiDAR-style sweep and a quiet star field. It nods to NURON (GPS-denied flight) and Fazari (sky).
+// Black and white since the 2026-12-21 restyle: grey-to-white points on the black panel, no colour.
 // Three.js r170, four Points objects, everything procedural: no assets to download.
 import * as THREE from 'three';
 
@@ -59,15 +60,15 @@ const TERRAIN_VERT = /* glsl */ `
     float depth = -mv.z;
 
     float k = clamp((h + 0.7) / 2.1, 0.0, 1.0);           // 0 valleys .. 1 ridges
-    vec3 deep = vec3(0.16, 0.25, 0.52);
-    vec3 blue = vec3(0.50, 0.71, 1.00);                    // --accent-2
-    vec3 gold = vec3(0.95, 0.76, 0.36);                    // --accent
-    vec3 c = mix(deep, blue, smoothstep(0.25, 0.70, k));
-    c = mix(c, gold, smoothstep(0.78, 1.00, k));
+    vec3 deep = vec3(0.34);                                // valleys: dim grey
+    vec3 mid = vec3(0.68);
+    vec3 peak = vec3(1.0);                                 // ridges: white
+    vec3 c = mix(deep, mid, smoothstep(0.25, 0.70, k));
+    c = mix(c, peak, smoothstep(0.78, 1.00, k));
 
     // a slow LiDAR-style sweep moving away from the viewer
     float scan = exp(-pow((depth - uScan) * 0.8, 2.0));
-    c += vec3(0.30, 0.55, 1.00) * scan * 0.55;
+    c += vec3(0.62) * scan * 0.55;
 
     float far = 1.0 - smoothstep(16.0, 34.0, depth);
     float near = smoothstep(1.0, 3.5, depth);
@@ -90,7 +91,7 @@ const STAR_VERT = /* glsl */ `
     vec4 mv = modelViewMatrix * vec4(position, 1.0);
     gl_Position = projectionMatrix * mv;
     float tw = 0.55 + 0.45 * sin(uTime * (0.5 + aSeed * 1.6) + aSeed * 40.0);
-    vColor = mix(vec3(0.76, 0.85, 1.0), vec3(1.0, 0.86, 0.60), step(0.86, aSeed));
+    vColor = mix(vec3(0.80), vec3(1.0), step(0.86, aSeed));
     vAlpha = tw * (0.22 + 0.5 * fract(aSeed * 7.31)) * uReveal * uFade;
     gl_PointSize = (1.0 + 1.5 * fract(aSeed * 3.17)) * uPixelRatio * min(uScale, 1.4);
   }
@@ -131,8 +132,8 @@ const FLOW_SPEED = 0.8;        // world units per second, towards the viewer
 const DRONE_Z = -6;            // the drone stays this far ahead
 const TRAIL = 220;             // samples in the flown path
 const TRAIL_DT = 1 / 30;       // seconds between samples
-const GOLD = new THREE.Color(0xf3c35b);
-const WHITE_GOLD = new THREE.Color(0xfff1cf);
+const PATH_INK = new THREE.Color(0xf2f2f2);   // flown path (was gold before the black-and-white restyle)
+const DRONE_INK = new THREE.Color(0xffffff);
 
 const hash = (n) => { const s = Math.sin(n) * 43758.5453123; return s - Math.floor(s); };
 
@@ -282,7 +283,7 @@ export async function initHero({ canvas, wrap, onReady, onNoWebGL }) {
       const key = i % 15 === 7;   // keyframes, as in visual odometry
       pAlpha[i] = Math.pow(1 - age, 1.2) * (key ? 1.0 : 0.8);
       pSize[i] = key ? 12 : 7;
-      GOLD.toArray(pCol, o);
+      PATH_INK.toArray(pCol, o);
     }
     const d = dronePos(t);
     for (let j = 0; j < 2; j++) {
@@ -290,7 +291,7 @@ export async function initHero({ canvas, wrap, onReady, onNoWebGL }) {
       pPos[o] = d[0]; pPos[o + 1] = d[1]; pPos[o + 2] = d[2];
       pAlpha[i] = j === 0 ? 0.2 + 0.06 * Math.sin(t * 2.2) : 1;
       pSize[i] = j === 0 ? 64 : 17;
-      (j === 0 ? GOLD : WHITE_GOLD).toArray(pCol, o);
+      (j === 0 ? PATH_INK : DRONE_INK).toArray(pCol, o);
     }
     pathGeo.attributes.position.needsUpdate = true;
     pathGeo.attributes.aAlpha.needsUpdate = true;
@@ -327,13 +328,7 @@ export async function initHero({ canvas, wrap, onReady, onNoWebGL }) {
   layout();
   new ResizeObserver(layout).observe(wrap);
 
-  let scrollK = 0;
-  function onScroll() {
-    scrollK = THREE.MathUtils.clamp(scrollY / (innerHeight * 0.8), 0, 1);
-    if (reduced) requestRender();
-  }
-  addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
+  let scatterK = 0;               // 0 = fully visible; only setScatter() below changes it
 
   // ------------------------------------------------------------ loop
   function frame(now) {
@@ -348,7 +343,8 @@ export async function initHero({ canvas, wrap, onReady, onNoWebGL }) {
       stepPath(t, dt);
       writePath(t);
     }
-    uniforms.uFade.value = 1 - 0.85 * scrollK;
+    // the panel no longer sits behind the text, so it only fades for the qa tool's setScatter()
+    uniforms.uFade.value = 1 - 0.85 * scatterK;
     renderer.render(scene, camera);
     if (!heroReady && (reduced || t > 1.9)) { heroReady = true; onReady?.(); }
   }
@@ -387,7 +383,7 @@ export async function initHero({ canvas, wrap, onReady, onNoWebGL }) {
 
   return {
     renderer, scene, camera, uniforms,
-    setScatter(v) { scrollK = v; requestRender(); },
+    setScatter(v) { scatterK = v; requestRender(); },
     snapshot() { frame(performance.now()); return renderer.domElement.toDataURL('image/png'); },
   };
 }
