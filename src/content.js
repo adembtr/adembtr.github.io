@@ -40,7 +40,7 @@ export const UI = {
     'about.kicker': 'About',
     'about.title': 'Building towards brain-like minds for humanoid robots.',
     'about.p1':
-      'I am a third-year Computer Engineering student at Sakarya University and chose my field because I love it. I research everything I work on in depth and do not stop until it is at its best. Just as in founding <a href="https://www.linkedin.com/company/nurelif" target="_blank" rel="noopener">my own company</a>, I begin every piece of work by analysing all the competitors in the market: I take what they do well, add what they lack to my own product and raise it to a level where it can compete with them. I learn a subject in enough depth to convince any investor I meet.',
+      'I am a third-year Computer Engineering student at Sakarya University. Throughout my education I have always taken on hard work and wrestled with deep problems that no one else could solve. The fact that no one has managed something motivates me even more. Whatever happens, I always find a way to a solution: whether it is a difficult project, company research or a customer analysis, I approach the problem from several angles and by different routes, and I examine everything down to the deepest level. This is why the work I finish, such as <a href="https://elifapps.com/apps/dotnote/" target="_blank" rel="noopener">Dotnote</a> and <a href="https://adembtr.github.io/board/" target="_blank" rel="noopener">Tahta</a>, reaches a high standard. I have a strong command of AI models: I am developing a new language for Tahta. Even PhD students at my university cannot use AI as well as I do; I teach machine learning to a PhD student, and I introduced AI to my physics professor, who works on quantum physics. I have run projects with most models, from Claude Mythos to GPT-6.3 Astra and similar models, and I have not yet met anyone in this field who uses them better than I do. With a team that works day and night as I do, I believe we can bring about a revolution in AI.',
     'about.p2':
       'I care about why a method works, not only that it runs: I trace failures to their root cause and measure every fix — corrupt frames 9% → 0%, worst-case position error 982 m → 6.4 m.',
     'about.p3':
@@ -125,7 +125,7 @@ export const UI = {
     'about.kicker': 'Hakkımda',
     'about.title': 'İnsansı robotlar için beyin benzeri bir zekâya doğru.',
     'about.p1':
-      'Sakarya Üniversitesi’nde Bilgisayar Mühendisliği 3. sınıf öğrencisiyim; bölümümü severek seçtim. Yaptığım her işi derinlemesine araştırırım ve en iyi hâline getirmeden bırakmam. <a href="https://www.linkedin.com/company/nurelif" target="_blank" rel="noopener">Şirketimi</a> kurarken olduğu gibi, her işe pazardaki bütün rakipleri analiz ederek başlarım: iyi yaptıklarını alır, eksik bıraktıklarını kendi ürünüme ekler, ürünümü onlarla rekabet edebilecek seviyeye taşırım. Bir konuyu, karşıma çıkan yatırımcıları ikna edebilecek derinlikte öğrenirim.',
+      'Sakarya Üniversitesi’nde Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Eğitim hayatım boyunca hep zor işlerle uğraştım; derin ve kimsenin çözemediği problemlere kafa yordum. Bir işi kimsenin yapamamış olması beni daha da motive eder. Ne olursa olsun mutlaka bir çözüm yolu geliştiririm: zor bir proje, şirket araştırması ya da müşteri analizi fark etmez, probleme birden fazla bakış açısıyla ve farklı yollardan yaklaşır, her şeyi en derinine kadar incelerim. Bu sayede bitirdiğim işler, <a href="https://elifapps.com/apps/dotnote/" target="_blank" rel="noopener">Dotnote</a> ve <a href="https://adembtr.github.io/board/" target="_blank" rel="noopener">Tahta</a> gibi, iyi bir seviyede biter. Yapay zekâ modellerine hâkimim: Tahta için yeni bir dil geliştiriyorum. Üniversitemizde doktora öğrencileri bile yapay zekâyı benim kadar iyi kullanamıyor; bir doktora öğrencisine makine öğrenmesi eğitimi veriyorum, kuantum üzerine çalışan fizik hocama da yapay zekâyı ben tanıttım. Claude Mythos’tan GPT-6.3 Astra ve benzeri modellere kadar çoğu modelle proje yürüttüm; bu alanda henüz benden iyi kullanan biriyle karşılaşmadım. Benim gibi gece gündüz demeden çalışacak bir ekiple yapay zekâda bir devrime imza atabileceğimize inanıyorum.',
     'about.p2':
       'Bir yöntemin yalnızca çalışmasıyla değil, neden çalıştığıyla ilgileniyorum: hataları kök nedenine kadar izliyor ve her düzeltmeyi ölçüyorum — bozuk kareler %9 → %0, en kötü konum hatası 982 m → 6,4 m.',
     'about.p3':
@@ -640,8 +640,8 @@ export const EDUCATION = [
     title: { en: 'B.Sc. Computer Engineering', tr: 'Lisans, Bilgisayar Mühendisliği' },
     org: { en: 'Sakarya University · GPA 3.48 / 4.00', tr: 'Sakarya Üniversitesi · GNO 3,48 / 4,00' },
     text: {
-      en: 'High Honor List (Fall 2024–25, Fall 2025–26) and Honor List (Spring 2024–25, Spring 2025–26). Relevant courses and study areas: Data Structures · Programming in C and C++ · Python · Machine Learning · Deep Learning · Reinforcement Learning.',
-      tr: 'Yüksek Onur Listesi (2024–25 Güz, 2025–26 Güz) ve Onur Listesi (2024–25 Bahar, 2025–26 Bahar). İlgili dersler ve çalışma alanları: Veri Yapıları · C ve C++ ile Programlama · Python · Makine Öğrenmesi · Derin Öğrenme · Pekiştirmeli Öğrenme.',
+      en: 'High Honor List (Fall 2024–25, Fall 2025–26) and Honor List (Spring 2024–25, Spring 2025–26). Relevant courses and study areas: Data Structures · C and C++ · Python · Machine Learning · Deep Learning · Reinforcement Learning · Rust and other languages.',
+      tr: 'Yüksek Onur Listesi (2024–25 Güz, 2025–26 Güz) ve Onur Listesi (2024–25 Bahar, 2025–26 Bahar). İlgili dersler ve çalışma alanları: Veri Yapıları · C ve C++ · Python · Makine Öğrenmesi · Derin Öğrenme · Pekiştirmeli Öğrenme · Rust ve diğer diller.',
     },
   },
   {
@@ -697,23 +697,11 @@ export const COMP_2027 = [
   },
   {
     when: ONGOING,
-    title: { en: 'TEKNOFEST 2027 International UAV Competition — Rotary Wing', tr: 'TEKNOFEST 2027 Uluslararası İnsansız Hava Aracı Yarışması — Döner Kanat' },
-    url: {
-      en: 'https://www.teknofest.org/en/competitions/international-unmanned-aerial-vehicle-competition/',
-      tr: 'https://teknofest.org/tr/yarismalar/uluslararasi-insansiz-hava-araci-yarismasi/',
-    },
-    text: {
-      en: 'Fully autonomous multicopter of our own design; targets found by image processing.',
-      tr: 'Kendi tasarımımız tam otonom multikopter; hedefler görüntü işlemeyle bulunur.',
-    },
-  },
-  {
-    when: ONGOING,
     title: { en: 'TEKNOFEST 2027 Rocket Competition — A2 Mid-Altitude (≥ 8,000 ft)', tr: 'TEKNOFEST 2027 Roket Yarışması — A2 Orta İrtifa (en az 8.000 ft)' },
     url: { en: 'https://www.teknofest.org/en/competitions/rocket-competition/', tr: 'https://www.teknofest.org/tr/yarismalar/roket-yarismasi/' },
     text: {
-      en: 'Responsible for the embedded flight software (team Skyforce-F Aerospace).',
-      tr: 'Gömülü uçuş yazılımı sorumlusu (Skyforce-F Aerospace takımı).',
+      en: 'Responsible for the embedded flight software and the ground station (team Skyforce-F Aerospace).',
+      tr: 'Gömülü uçuş yazılımı ve yer istasyonu sorumlusu (Skyforce-F Aerospace takımı).',
     },
   },
 ];
@@ -726,15 +714,9 @@ export const HONORS = [
     url: 'https://tubitak.gov.tr/tr/burslar/lisans-onlisans/destek-programlari/2209-b-universite-ogrencileri-sanayiye-yonelik-arastirma-projeleri-destegi-programi',
     org: { en: 'Principal investigator · advisor Prof. Dr. Cemil Öz · industry advisor Datazza', tr: 'Proje yürütücüsü · danışman Prof. Dr. Cemil Öz · sanayi danışmanı Datazza' },
     text: {
-      en: '“Ghost Cursor”, an AI assistant that controls multiple screens by voice.',
-      tr: '“Hayalet İmleç” (Ghost Cursor): birden çok ekranı sesle yöneten yapay zekâ yardımcısı.',
+      en: '“Ghost Cursor”, an AI assistant that controls multiple screens by voice and quickly understands and carries out tasks such as financial transactions.',
+      tr: '“Hayalet İmleç” (Ghost Cursor): birden çok ekranı sesle yöneten, finans işlemleri gibi görevleri hızlıca anlayıp uygulayan yapay zekâ yardımcısı.',
     },
-  },
-  {
-    when: { en: '2026 – 2027', tr: '2026 – 2027' },
-    title: { en: 'Türkiye Siber Vatan Program 2027 — accepted', tr: 'Türkiye Siber Vatan Programı 2027 — kabul edildi' },
-    url: 'https://sibervatan.org/',
-    text: { en: 'Cybersecurity training (Sakarya cohort).', tr: 'Siber güvenlik eğitimi (Sakarya grubu).' },
   },
   {
     when: { en: '2026', tr: '2026' },
